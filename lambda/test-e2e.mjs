@@ -87,7 +87,7 @@ await page.screenshot({ path: SHOTS + "6-upload.png" });
 await clickText(".source button", "Edit text");
 
 // 7. Preview PDF (the editor opens the returned S3 link in a new tab)
-const previewResp = page.waitForResponse((r) => r.url().endsWith("/api") && (r.request().postData() || "").includes('"action":"preview"'), { timeout: 90000 });
+const previewResp = page.waitForResponse((r) => r.request().method() === "POST" && (r.request().postData() || "").includes('"action":"preview"'), { timeout: 90000 });
 await page.click("#btn-preview");
 const pr = await (await previewResp).json();
 ok(typeof pr.url === "string" && pr.url.includes("/previews/") && pr.pageCount === 14, `Preview PDF builds (${pr.pageCount} pages)`);
