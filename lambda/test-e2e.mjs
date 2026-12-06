@@ -97,8 +97,17 @@ await page.waitForFunction(() => /Preview opened/.test(document.querySelector("#
 for (const p of await browser.pages()) if (p !== page) await p.close().catch(() => {});
 await page.bringToFront();
 
-// 8. Publish (test key)
+// 8. Publish (test key). NO_PUBLISH=1 stops at the confirm dialog (for runs against the live site).
 await page.click("#btn-publish");
+if (process.env.NO_PUBLISH) {
+  await page.waitForSelector("#modal:not([hidden])");
+  ok((await page.$eval("#modal-title", (e) => e.textContent)).includes("Publish"), "Publish asks for confirmation (cancelled: NO_PUBLISH)");
+  await page.click("#modal-cancel");
+  ok(errors.length === 0, "no page errors" + (errors.length ? ": " + errors.join(" | ") : ""));
+  await browser.close();
+  console.log(failures ? `${failures} FAILED` : "ALL PASSED");
+  process.exit(failures ? 1 : 0);
+}
 await page.waitForSelector("#modal:not([hidden])");
 await page.screenshot({ path: SHOTS + "7-publish-confirm.png" });
 await page.click("#modal-ok");
