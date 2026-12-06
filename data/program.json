@@ -1,0 +1,488 @@
+{
+  "version": 1,
+  "pages": {
+    "front": {
+      "mode": "edit",
+      "upload": null
+    },
+    "back": {
+      "mode": "edit",
+      "upload": null
+    },
+    "lyrics": {
+      "mode": "edit"
+    },
+    "score": {
+      "mode": "upload",
+      "upload": {
+        "key": "editor/uploads/hallelujah-choir-parts.pdf",
+        "name": "Hallelujah Choir Parts for printing.pdf",
+        "type": "application/pdf"
+      }
+    }
+  },
+  "front": {
+    "kicker": "Herriman South",
+    "title": "Community Christmas Concert",
+    "intro": "Welcome. Applause is encouraged after each performance. Songs marked *Audience song* are for everyone to sing; scan the QR code on the back for the words.",
+    "sections": [
+      {
+        "label": "Prelude",
+        "items": [
+          {
+            "num": "♪",
+            "title": "Harp prelude",
+            "sub": "Noelle Carrera, harp"
+          },
+          {
+            "num": "♪",
+            "title": "Away in a Manger, Candlelight Carol, The First Noel",
+            "sub": "Orchestra"
+          },
+          {
+            "num": "♪",
+            "title": "Sure on This Shining Night",
+            "sub": "Combined Choir"
+          }
+        ]
+      },
+      {
+        "label": "Program",
+        "items": [
+          {
+            "num": "212",
+            "audience": true,
+            "tag": "Audience song · Opening song, then invocation",
+            "title": "Far, Far Away on Judea’s Plains"
+          },
+          {
+            "num": "1",
+            "title": "O Nata Lux",
+            "sub": "“O Light Born of Light” · Combined Choir"
+          },
+          {
+            "num": "209",
+            "audience": true,
+            "tag": "Audience song",
+            "title": "Hark! The Herald Angels Sing"
+          },
+          {
+            "num": "2",
+            "title": "Picture a Christmas",
+            "sub": "Children’s Choir"
+          },
+          {
+            "num": "3",
+            "title": "Witness of Christmas",
+            "sub": "Children’s Choir"
+          },
+          {
+            "num": "206",
+            "audience": true,
+            "tag": "Audience song",
+            "title": "Away in a Manger"
+          },
+          {
+            "num": "4",
+            "title": "Deck the Halls",
+            "sub": "Flute trio: Angela Cowart, Abigail Cowart, Whitney Rasmussen"
+          },
+          {
+            "num": "5",
+            "title": "O Holy Night / Ave Maria",
+            "sub": "Vocal solo: George Silva"
+          },
+          {
+            "num": "6",
+            "title": "The First Noel",
+            "sub": "Combined Choir"
+          },
+          {
+            "num": "7",
+            "title": "The Prayer",
+            "sub": "Trumpet duet: Aidan Holman, Matt Estes"
+          },
+          {
+            "num": "8",
+            "title": "There Were Shepherds Abiding in the Field",
+            "sub": "Organ fantasia: Peter Joyce"
+          },
+          {
+            "num": "9",
+            "title": "Joy to the World",
+            "sub": "Youth Choir",
+            "cue": "Everyone joins on verse 4",
+            "columnBreak": true
+          },
+          {
+            "num": "10",
+            "title": "Peace, Peace, Peace",
+            "sub": "Vocal trio: Clarissa Anderson, Kayleen Oldham, Andrea Holgate"
+          },
+          {
+            "num": "11",
+            "title": "Gabriel’s Oboe",
+            "sub": "Tim Hoopes, oboe"
+          },
+          {
+            "num": "12",
+            "title": "Come Find His Rest",
+            "sub": "Combined Choir",
+            "cue": "Everyone joins on one verse"
+          },
+          {
+            "num": "213",
+            "audience": true,
+            "tag": "Audience song",
+            "title": "The First Noel"
+          },
+          {
+            "num": "13",
+            "title": "Silent Night",
+            "sub": "Bell Choir"
+          },
+          {
+            "num": "14",
+            "title": "Christmas Medley, with Angels We Have Heard on High",
+            "sub": "Bagpipes: Stephen Olson",
+            "cue": "Everyone joins on verse 3"
+          },
+          {
+            "num": "204",
+            "audience": true,
+            "tag": "Audience song",
+            "title": "Silent Night"
+          },
+          {
+            "num": "15",
+            "title": "Look at the World",
+            "sub": "Children’s Choir and Combined Choir"
+          },
+          {
+            "num": "16",
+            "title": "Hallelujah Chorus",
+            "sub": "Combined Choir",
+            "cue": "If you can, please rise. You’re welcome to join."
+          },
+          {
+            "num": "17",
+            "title": "O Come, All Ye Faithful",
+            "sub": "Combined Choir",
+            "cue": "Everyone joins on verse 3"
+          }
+        ]
+      },
+      {
+        "label": "Postlude",
+        "items": [
+          {
+            "num": "♪",
+            "title": "Organ postlude"
+          }
+        ]
+      }
+    ]
+  },
+  "back": {
+    "singAlongTitle": "Sing Along",
+    "qrCaption": "Scan for the words",
+    "singAlong": [
+      {
+        "num": "212",
+        "title": "Far, Far Away on Judea’s Plains"
+      },
+      {
+        "num": "209",
+        "title": "Hark! The Herald Angels Sing"
+      },
+      {
+        "num": "206",
+        "title": "Away in a Manger"
+      },
+      {
+        "num": "201",
+        "title": "Joy to the World",
+        "note": "verse 4"
+      },
+      {
+        "num": "♪",
+        "title": "Come Find His Rest",
+        "note": "one verse"
+      },
+      {
+        "num": "213",
+        "title": "The First Noel"
+      },
+      {
+        "num": "203",
+        "title": "Angels We Have Heard on High",
+        "note": "verse 3"
+      },
+      {
+        "num": "204",
+        "title": "Silent Night"
+      },
+      {
+        "num": "202",
+        "title": "O Come, All Ye Faithful",
+        "note": "verse 3"
+      }
+    ],
+    "thanksTitle": "With Warmest Thanks",
+    "thanks": [
+      [
+        {
+          "label": "Chorister",
+          "text": "Emily Castleton"
+        },
+        {
+          "label": "Conductors",
+          "text": "Brett Thelin, Tanner Dehaan, Kayleen Oldham, Camee Montgomery, Lisa LeStarge, Charisse Orton, Tim Hoopes, Junhyon Park"
+        },
+        {
+          "label": "Organists",
+          "text": "Alana Eaton, Matt Barlocker, Tanner Dehaan"
+        },
+        {
+          "label": "Pianists",
+          "text": "Amy Jensen, Deirdra Patterson, Matt Barlocker, Jenifer Laker"
+        },
+        {
+          "label": "Featured Instrumentalists and Vocalists",
+          "text": "George Silva, Hayley Fitzgerald, Jenifer Laker, Clarissa Anderson, Kayleen Oldham, Andrea Holgate, Tim Hoopes, Whitney Rasmussen, Angela Cowart, Abigail Cowart, Aidan Holman, Matt Estes, Noelle Carrera"
+        },
+        {
+          "label": "Children’s and Youth Choirs",
+          "text": "100+ beautiful voices, with special thanks to parents and children’s choir leaders"
+        }
+      ],
+      [
+        {
+          "label": "Bell and Combined Choirs",
+          "text": "80+ amazing voices"
+        },
+        {
+          "label": "Nativity Presentation",
+          "text": "Shawn Whittaker, Melissa Whittaker, Gerry Graves, Brock Morris, and many helping hands from our wards and neighbors"
+        },
+        {
+          "label": "Program and Flyer",
+          "text": "Senah Park, Christopher Kearl"
+        },
+        {
+          "label": "Ushers, Sound and Facility",
+          "text": "Dave Holman, Cameron Holman, Dan Noorda, Charlie Hughes, Jason Miller, Kit Gregson, Angela Reyes, Steve Martin, Jeff Harmon, John Cheney, Greg Buckmelter, Bruce Siebold, Debbie Siebold, Hyung-Jong Jeon, Brent Green, Ross Fotheringham, Jacob Patterson, Michael Fry"
+        },
+        {
+          "label": "Refreshments",
+          "text": "Tyler Crook and many helping hands"
+        }
+      ]
+    ],
+    "orchestraTitle": "Orchestra",
+    "orchestra": [
+      [
+        {
+          "label": "Violins",
+          "text": "Jenifer Laker, Yenah Park, Nick Munns, Hayley Fitzgerald, Jen Cutrer, Heidi Skousen, Kristin Palmer, Ruth Miles, Caden Lee, Truman Lambson, Claire Preece, West Schneyder"
+        },
+        {
+          "label": "Violas",
+          "text": "Annie Nielson, Savannah Patterson"
+        },
+        {
+          "label": "Cellos",
+          "text": "Kathy Woodcox, Aspen Cowart, Hannah Seohyun Lee, Ansley Withers"
+        }
+      ],
+      [
+        {
+          "label": "Flutes",
+          "text": "Angela Cowart, Abigail Cowart, Andrea Smith"
+        },
+        {
+          "label": "Oboes",
+          "text": "Tim Hoopes, Whitney Rasmussen"
+        },
+        {
+          "label": "Trumpets",
+          "text": "Aidan Holman, Matt Estes, Stephanie Hunter"
+        },
+        {
+          "label": "Trombone and Harp",
+          "text": "Tim Sorenson, trombone; Noelle Carrera, harp"
+        }
+      ]
+    ],
+    "closing": "Special thanks to all parents, the children’s choir leaders, and everyone not listed here who gave countless hours to make this concert possible.",
+    "footer": "Merry Christmas"
+  },
+  "lyrics": {
+    "kicker": "Herriman South",
+    "title": "Sing Along Lyrics",
+    "intro": "Words for every *Audience song*, in program order.",
+    "sectionLabel": "Audience Songs",
+    "continuedLabel": "Sing Along Lyrics · Continued",
+    "songs": [
+      {
+        "num": "212",
+        "title": "Far, Far Away on Judea’s Plains",
+        "verses": [
+          {
+            "n": "1",
+            "text": "Far, far away on Judea’s plains,\nShepherds of old heard the joyous strains:"
+          },
+          {
+            "chorus": true,
+            "text": "Glory to God,\nGlory to God,\nGlory to God in the highest;\nPeace on earth, goodwill to men;\nPeace on earth, goodwill to men!"
+          },
+          {
+            "n": "2",
+            "text": "Sweet are these strains of redeeming love,\nMessage of mercy from heav’n above:"
+          },
+          {
+            "n": "3",
+            "text": "Lord, with the angels we too would rejoice;\nHelp us to sing with the heart and voice:"
+          },
+          {
+            "n": "4",
+            "text": "Hasten the time when, from ev’ry clime,\nMen shall unite in the strains sublime:"
+          }
+        ]
+      },
+      {
+        "num": "209",
+        "title": "Hark! The Herald Angels Sing",
+        "verses": [
+          {
+            "n": "1",
+            "text": "Hark! the herald angels sing\nGlory to the newborn King!\nPeace on earth and mercy mild,\nGod and sinners reconciled!\nJoyful, all ye nations, rise;\nJoin the triumph of the skies;\nWith th’angelic host proclaim\nChrist is born in Bethlehem!"
+          },
+          {
+            "chorus": true,
+            "text": "Hark! the herald angels sing\nGlory to the newborn King!"
+          },
+          {
+            "n": "2",
+            "text": "Hail the heav’n-born Prince of Peace!\nHail the Son of Righteousness!\nLight and life to all he brings,\nRis’n with healing in his wings.\nMild he lays his glory by,\nBorn that man no more may die;\nBorn to raise the sons of earth,\nBorn to give them second birth."
+          }
+        ]
+      },
+      {
+        "num": "206",
+        "title": "Away in a Manger",
+        "verses": [
+          {
+            "n": "1",
+            "text": "Away in a manger, no crib for his bed,\nThe little Lord Jesus laid down his sweet head;\nThe stars in the heavens looked down where he lay,\nThe little Lord Jesus, asleep on the hay."
+          },
+          {
+            "n": "2",
+            "text": "The cattle are lowing; the poor baby wakes,\nBut little Lord Jesus, no crying he makes.\nI love thee, Lord Jesus; look down from the sky\nAnd stay by my cradle till morning is nigh."
+          },
+          {
+            "n": "3",
+            "text": "Be near me, Lord Jesus; I ask thee to stay\nClose by me forever, and love me, I pray.\nBless all the dear children in thy tender care,\nAnd fit us for heaven to live with thee there."
+          }
+        ]
+      },
+      {
+        "num": "201",
+        "title": "Joy to the World",
+        "cue": "Everyone joins on verse 4",
+        "verses": [
+          {
+            "n": "4",
+            "text": "Rejoice! Rejoice in the Most High,\nWhile Israel spreads abroad\nLike stars that glitter in the sky,\nAnd ever worship God,\nAnd ever worship God,\nAnd ever, and ever worship God."
+          }
+        ]
+      },
+      {
+        "num": "♪",
+        "title": "Come Find His Rest",
+        "cue": "Everyone joins on one verse",
+        "verses": [
+          {
+            "text": "I heard the voice of Jesus say,\n“Come unto me and rest;\nLay down, O weary one, lay down\nYour head upon my breast.”\nI came to Jesus as I was,\nSo weary, worn, and sad;\nI found in Him a resting place,\nAnd He has made me glad."
+          }
+        ]
+      },
+      {
+        "num": "213",
+        "title": "The First Noel",
+        "verses": [
+          {
+            "n": "1",
+            "text": "The first Noel the angel did say\nWas to certain poor shepherds in fields as they lay,\nIn fields where they lay keeping their sheep\nOn a cold winter’s night that was so deep."
+          },
+          {
+            "chorus": true,
+            "text": "Noel, Noel, Noel, Noel!\nBorn is the King of Israel!"
+          },
+          {
+            "n": "2",
+            "text": "They looked up and saw a star\nShining in the East beyond them far,\nAnd to the earth it gave great light,\nAnd so it continued both day and night."
+          }
+        ]
+      },
+      {
+        "num": "203",
+        "title": "Angels We Have Heard on High",
+        "cue": "Everyone joins on verse 3",
+        "verses": [
+          {
+            "n": "3",
+            "text": "Come to Bethlehem and see\nHim whose birth the angels sing;\nCome, adore on bended knee\nChrist the Lord, the newborn King."
+          },
+          {
+            "chorus": true,
+            "text": "Gloria in excelsis Deo.\nGloria in excelsis Deo."
+          }
+        ]
+      },
+      {
+        "num": "204",
+        "title": "Silent Night",
+        "verses": [
+          {
+            "n": "1",
+            "text": "Silent night! Holy night!\nAll is calm, all is bright\nRound yon virgin mother and Child.\nHoly Infant, so tender and mild,\nSleep in heavenly peace;\nSleep in heavenly peace."
+          },
+          {
+            "n": "2",
+            "text": "Silent night! Holy night!\nShepherds quake at the sight!\nGlories stream from heaven afar;\nHeav’nly hosts sing Alleluia!\nChrist, the Savior, is born!\nChrist, the Savior, is born!"
+          },
+          {
+            "n": "3",
+            "text": "Silent night! Holy night!\nSon of God, love’s pure light\nRadiant beams from thy holy face,\nWith the dawn of redeeming grace,\nJesus, Lord, at thy birth;\nJesus, Lord, at thy birth."
+          }
+        ]
+      },
+      {
+        "num": "♪",
+        "title": "Hallelujah Chorus",
+        "cue": "If you can, please rise. You’re welcome to join.",
+        "verses": [
+          {
+            "text": "Full choir parts follow the lyrics, starting on page {scorePage}."
+          }
+        ]
+      },
+      {
+        "num": "202",
+        "title": "O Come, All Ye Faithful",
+        "cue": "Everyone joins on verse 3",
+        "verses": [
+          {
+            "n": "3",
+            "text": "Sing, choirs of angels,\nSing in exultation;\nSing, all ye citizens of heav’n above!\nGlory to God,\nAll glory in the highest!"
+          },
+          {
+            "chorus": true,
+            "text": "Oh, come, let us adore him;\nOh, come, let us adore him;\nOh, come, let us adore him,\nChrist, the Lord."
+          }
+        ]
+      }
+    ]
+  }
+}

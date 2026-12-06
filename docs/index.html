@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Program Editor · Herriman Christmas Concert</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 16 16%27%3E%3Ccircle cx=%275%27 cy=%2712%27 r=%273.2%27 fill=%27%231d4a37%27/%3E%3Crect x=%277.4%27 y=%271.5%27 width=%271.6%27 height=%2710.5%27 fill=%27%231d4a37%27/%3E%3Cpath d=%27M9 1.5c.5 2.6 4.5 3.5 3.5 7.5.2-2.4-1.8-3.6-3.5-4z%27 fill=%27%231d4a37%27/%3E%3C/svg%3E">
+<link rel="stylesheet" href="editor.css">
+</head>
+<body>
+
+<div id="login" class="login" hidden>
+  <form id="login-form" class="login-card">
+    <div class="kicker">Herriman South</div>
+    <h1>Program Editor</h1>
+    <p class="muted">Edit the concert program and publish it to <b>ckearl.com/hc26</b>, the page the QR code opens.</p>
+    <label class="field"><span>Password</span><input id="password" type="password" autocomplete="current-password" required></label>
+    <button class="btn primary" type="submit">Open the editor</button>
+    <p id="login-error" class="error" hidden></p>
+  </form>
+</div>
+
+<div id="app" class="app" hidden>
+  <header class="bar">
+    <div class="brand"><span class="kicker">Herriman South</span><strong>Program Editor</strong></div>
+    <div id="status" class="status"></div>
+    <div class="actions">
+      <button id="btn-discard" class="btn ghost" type="button" hidden>Discard changes</button>
+      <button id="btn-preview" class="btn" type="button">Preview PDF</button>
+      <button id="btn-publish" class="btn primary" type="button">Publish</button>
+    </div>
+  </header>
+  <div id="notice" class="notice" hidden></div>
+  <main class="split">
+    <section class="editor">
+      <nav class="tabs" role="tablist">
+        <button role="tab" data-tab="front">Front</button>
+        <button role="tab" data-tab="back">Back</button>
+        <button role="tab" data-tab="lyrics">Lyrics</button>
+        <button role="tab" data-tab="score">Sheet music</button>
+      </nav>
+      <div id="panel" class="panel"></div>
+    </section>
+    <section class="preview">
+      <div class="preview-head"><span>Live preview</span><span id="preview-info" class="muted"></span></div>
+      <iframe id="preview" src="print.html" title="Program preview"></iframe>
+    </section>
+  </main>
+</div>
+
+<div id="modal" class="modal" hidden>
+  <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <h2 id="modal-title"></h2>
+    <div id="modal-body"></div>
+    <div class="modal-actions">
+      <button id="modal-cancel" class="btn ghost" type="button">Cancel</button>
+      <button id="modal-ok" class="btn primary" type="button">OK</button>
+    </div>
+  </div>
+</div>
+
+<script type="module" src="editor.js"></script>
+</body>
+</html>

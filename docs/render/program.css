@@ -1,0 +1,132 @@
+/* Herriman program pages. One CSS px = one unit of the 542 x 826 design;
+   printed at 406.5 x 619.5pt (1px = 0.75pt). Measured from the conductor's exports. */
+@font-face { font-family: "Cormorant Garamond"; src: url("../fonts/CormorantGaramond-Medium.ttf"); font-weight: 500; font-style: normal; }
+@font-face { font-family: "Cormorant Garamond"; src: url("../fonts/CormorantGaramond-SemiBold.ttf"); font-weight: 600; font-style: normal; }
+@font-face { font-family: "Cormorant Garamond"; src: url("../fonts/CormorantGaramond-Bold.ttf"); font-weight: 700; font-style: normal; }
+@font-face { font-family: "Cormorant Garamond"; src: url("../fonts/CormorantGaramond-Italic.ttf"); font-weight: 400; font-style: italic; }
+@font-face { font-family: "Cormorant Garamond"; src: url("../fonts/CormorantGaramond-MediumItalic.ttf"); font-weight: 500; font-style: italic; }
+/* Source Sans 3: official Adobe 3.052 files (unmodified, per its OFL Reserved Font Name); the overrides
+   reproduce the Google Fonts build's metrics, which the design was laid out with. */
+@font-face { font-family: "Source Sans 3"; src: url("../fonts/SourceSans3-Regular.ttf"); ascent-override: 102.4%; descent-override: 40%; line-gap-override: 0%; font-weight: 400; font-style: normal; }
+@font-face { font-family: "Source Sans 3"; src: url("../fonts/SourceSans3-SemiBold.ttf"); ascent-override: 102.4%; descent-override: 40%; line-gap-override: 0%; font-weight: 600; font-style: normal; }
+@font-face { font-family: "Source Sans 3"; src: url("../fonts/SourceSans3-Bold.ttf"); ascent-override: 102.4%; descent-override: 40%; line-gap-override: 0%; font-weight: 700; font-style: normal; }
+@font-face { font-family: "Source Sans 3"; src: url("../fonts/SourceSans3-Italic.ttf"); ascent-override: 102.4%; descent-override: 40%; line-gap-override: 0%; font-weight: 400; font-style: italic; }
+
+:root {
+  --ink: #0f2a22;
+  --forest: #1d4a37;
+  --text: #15211c;
+  --muted: #55645c;
+  --note: #4a5a52;
+  --red: #a8122b;
+  --gold: #c9a24a;
+  --gold-soft: #d4b56e;
+  --rule: #d4ded8;
+  --rule-col: #d8e3dc;
+  --rule-row: #e1e9e4;
+  --box: #c9d6ce;
+  --serif: "Cormorant Garamond", serif;
+  --sans: "Source Sans 3", sans-serif;
+}
+@page { size: 542px 826px; margin: 0; }
+.hp * { box-sizing: border-box; margin: 0; padding: 0; }
+.hp { -webkit-print-color-adjust: exact; print-color-adjust: exact; font-kerning: normal; text-rendering: geometricPrecision; }
+
+.hp .page { position: relative; width: 542px; height: 826px; overflow: hidden; background: #fff; break-after: page; }
+.hp .page:last-child { break-after: auto; }
+.hp .frame-outer { position: absolute; left: 18.25px; top: 18.25px; right: 18.25px; bottom: 18.25px; border: 1px solid var(--forest); }
+.hp .frame-inner { position: absolute; left: 22.25px; top: 22.25px; right: 22.25px; bottom: 22.25px; border: 1px solid var(--gold); }
+.hp .upload-page img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; }
+.hp .overflow-flag { outline: 3px solid #e00; outline-offset: -3px; }
+
+/* shared bits */
+.hp .kicker { font: 700 9px/1 var(--sans); letter-spacing: .267em; color: var(--forest); text-transform: uppercase; text-align: center; }
+.hp .ornament { display: flex; align-items: center; justify-content: center; gap: 9px; }
+.hp .ornament i { display: block; width: 67px; border-top: 1px solid var(--gold-soft); }
+.hp .ornament svg { width: 11px; height: 11px; display: block; }
+.hp .hl { color: var(--red); font-style: inherit; }
+.hp .note-glyph { display: inline-block; width: .62em; height: .9em; vertical-align: -.08em; }
+.hp .label { font: 700 9px/1 var(--sans); letter-spacing: .156em; color: var(--forest); text-transform: uppercase; }
+.hp .section { display: flex; align-items: center; gap: 10px; }
+.hp .section::after { content: ""; flex: 1; border-top: 1px solid var(--rule); }
+@media print { .hp .overflow-flag { outline: none; } }
+
+/* ---------------- front ---------------- */
+.hp .front .content { position: absolute; left: 34px; right: 34px; top: 41.5px; bottom: 40px; display: flex; flex-direction: column; }
+.hp .front h1 { font: 700 33px/1 var(--serif); color: var(--ink); text-align: center; margin-top: 6px; }
+.hp .front .ornament { margin-top: 11px; }
+.hp .front .intro { font: italic 400 12.8px/18px var(--serif); color: var(--text); text-align: center; margin-top: 7.5px; }
+.hp .front .cols { position: relative; margin-top: 5.5px; column-count: 2; column-gap: 30px; column-fill: balance; column-rule: 1px solid var(--rule-col); padding-bottom: 4px; }
+.hp .front .section { margin: 9.5px 0 6px; break-after: avoid; }
+.hp .front .cols > .section:first-child { margin-top: 10px; }
+.hp .front .item { display: grid; grid-template-columns: 30px 1fr; break-inside: avoid; padding: 1.5px 0 2px; }
+.hp .front .item.colbreak { break-before: column; }
+.hp .front .num { font: 700 13px/15.5px var(--serif); color: var(--ink); text-align: right; padding-right: 8px; font-variant-numeric: oldstyle-nums; }
+.hp .front .item.audience .num { color: var(--red); font-size: 11px; line-height: 13.5px; }
+.hp .front .num .note-glyph { color: var(--ink); width: 8px; height: 12px; }
+.hp .front .title { font: 700 13px/15.5px var(--serif); color: var(--ink); }
+.hp .front .tag { font: 600 9.5px/12px var(--sans); color: var(--red); }
+.hp .front .sub { font: 400 10px/13.5px var(--sans); color: var(--muted); margin-top: .5px; }
+.hp .front .cue { font: italic 400 11px/15px var(--serif); color: var(--red); margin: -1.5px 0 2px; }
+.hp .front .cell { grid-column: 2; }
+
+/* ---------------- back ---------------- */
+.hp .back .content { position: absolute; left: 34px; right: 34px; top: 34px; bottom: 40px; display: flex; flex-direction: column; }
+.hp .back .singalong { border: 1px solid var(--box); display: grid; grid-template-columns: 146px 1fr; padding: 10px 11px 12px 0; height: 213px; }
+.hp .back .qr { display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 12px 7.5px 0 0; }
+.hp .back .qr svg { width: 88.5px; height: 88.5px; color: var(--ink); display: block; }
+.hp .back .qr .caption { font: 600 9px/1 var(--sans); color: var(--forest); margin-top: 22.5px; }
+.hp .back h2.sa { font: 700 22.5px/1 var(--serif); color: var(--ink); margin: 2px 0 5px 1px; }
+.hp .back .rows { list-style: none; }
+.hp .back .rows li { display: grid; grid-template-columns: 32px 1fr; align-items: baseline; height: 18.1px; border-top: 1px solid var(--rule-row); padding-top: 2px; }
+.hp .back .rows li:first-child { border-top: 0; }
+.hp .back .rows .n { font: 700 12.4px/1 var(--serif); color: var(--red); text-align: right; padding-right: 6.5px; font-variant-numeric: oldstyle-nums; }
+.hp .back .rows .n .note-glyph { width: 7px; height: 10px; }
+.hp .back .rows .t { font: 400 11px/1 var(--sans); color: var(--text); }
+.hp .back .rows .v { font: italic 400 11px/1 var(--sans); color: var(--note); }
+.hp .back h2.thanks { font: 700 22.5px/1 var(--serif); color: var(--ink); text-align: center; margin-top: 9px; }
+.hp .back .ornament { margin-top: 4px; }
+.hp .back .ornament i { width: 52.5px; }
+.hp .back .two { display: grid; grid-template-columns: 1fr 1fr; column-gap: 28px; position: relative; }
+.hp .back .two::before { content: ""; position: absolute; left: 50%; top: -3px; bottom: -2px; border-left: 1px solid var(--rule-col); }
+.hp .back .two.thanks-cols { margin-top: 4.5px; }
+.hp .back .two.thanks-cols::before { top: 1px; }
+.hp .back .group { font: 400 10px/13.25px var(--sans); color: var(--text); margin-bottom: 3px; }
+/* line-height 0: the smaller label must not stretch the line box (Linux and macOS Chromium size mixed-font lines differently) */
+.hp .back .group .label { font-size: 8.33px; letter-spacing: .113em; margin-right: 5px; line-height: 0; }
+.hp .back .orch-head { display: flex; align-items: center; gap: 14px; margin: 10px 0 4px; }
+.hp .back .orch-head::before, .hp .back .orch-head::after { content: ""; flex: 1; border-top: 1px solid var(--rule); }
+.hp .back .orch-head .label { letter-spacing: .138em; }
+.hp .back .closing { font: italic 400 12px/15px var(--serif); color: var(--text); text-align: center; margin-top: 7.5px; padding: 0 8px; }
+.hp .back .footer { position: absolute; left: 0; right: 0; bottom: 8px; text-align: center; }
+.hp .back .footer span { display: inline-block; background: #fff; padding: 0 13px; font: 700 15px/20px var(--serif); color: var(--forest); }
+
+/* ---------------- lyrics ---------------- */
+.hp .lyrics .content { position: absolute; left: 42px; right: 42px; top: 40px; bottom: 42px; display: flex; flex-direction: column; }
+.hp .lyrics h1 { font: 700 38px/1.05 var(--serif); color: var(--ink); text-align: center; margin-top: 9px; }
+.hp .lyrics .ornament { margin: 9px 0 8px; }
+.hp .lyrics .intro { font: italic 400 12.6px/1.35 var(--serif); color: var(--text); text-align: center; }
+.hp .lyrics .section { margin: 18px 0 4px; }
+.hp .lyrics .section.cont { margin-top: 6px; }
+.hp .lyrics .label { font-size: 8.2px; letter-spacing: .26em; }
+.hp .lyrics .cols { flex: 1 1 0; min-height: 0; display: grid; grid-template-columns: 1fr 1fr; column-gap: 26px; position: relative; }
+.hp .lyrics .cols::before { content: ""; position: absolute; left: 50%; top: 0; bottom: 0; border-left: .75px solid var(--rule-row); }
+.hp .lyrics .col { min-height: 0; overflow: hidden; }
+.hp .lyrics .song { display: grid; grid-template-columns: 21px 1fr; padding-top: 12px; }
+.hp .lyrics .snum { font: 700 13px/1.15 var(--serif); color: var(--red); text-align: right; padding-right: 7px; padding-top: 1.5px; font-variant-numeric: oldstyle-nums; }
+.hp .lyrics .snum .note-glyph { width: 8px; height: 12px; }
+.hp .lyrics h2 { font: 700 16px/1.15 var(--serif); color: var(--ink); }
+.hp .lyrics .cue { font: italic 500 11.2px/1.25 var(--serif); color: var(--red); margin-top: 1px; font-variant-numeric: oldstyle-nums; }
+.hp .lyrics .verses { grid-column: 2; margin-top: 5px; }
+.hp .lyrics .v { position: relative; font: 400 9.9px/1.36 var(--sans); color: var(--text); margin-bottom: 6.5px; }
+.hp .lyrics .v:last-child { margin-bottom: 0; }
+.hp .lyrics .v b { position: absolute; left: -12px; width: 9px; text-align: right; font-weight: 600; color: var(--muted); }
+.hp .lyrics .l { display: block; padding-left: 1.1em; text-indent: -1.1em; text-wrap: balance; }
+.hp .lyrics .v.prose .l { padding-left: 0; text-indent: 0; text-wrap: pretty; }
+.hp .lyrics .chorus { padding-left: 10px; border-left: .9px solid var(--gold); font-style: italic; }
+.hp .lyrics .chorus-label { display: block; font: 700 6.8px/1.6 var(--sans); font-style: normal; letter-spacing: .22em; color: var(--forest); text-transform: uppercase; }
+
+/* editor-only stand-in for an uploaded PDF page */
+.hp .placeholder .ph { position: absolute; left: 60px; right: 60px; top: 300px; text-align: center; }
+.hp .placeholder .ph-title { font: 700 20px/1.3 var(--serif); color: var(--ink); margin-top: 10px; }
+.hp .placeholder .ph-text { font: 400 11px/1.5 var(--sans); color: var(--muted); margin-top: 8px; }

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Herriman program pages</title>
+<link rel="stylesheet" href="render/program.css">
+<style>
+  html, body { margin: 0; background: #fff; }
+  @media screen {
+    body.preview { background: #8a8f8c; padding: 18px 0; }
+    body.preview .page { margin: 0 auto 18px; box-shadow: 0 2px 10px rgba(0,0,0,.25); }
+  }
+</style>
+</head>
+<body>
+<div id="root"></div>
+<script type="module">
+  import { renderInto } from "./render/program.js";
+  import qrSvg from "./render/qr.js";
+  // Called by the PDF builder (puppeteer) and by the editor preview (postMessage).
+  window.__render = async (program, opts = {}) => {
+    window.__ready = false;
+    const report = await renderInto(document.getElementById("root"), program, { qrSvg, ...opts });
+    window.__ready = true;
+    return report;
+  };
+  // Editor preview: scale the 542px pages to the pane width.
+  const fit = () => { if (document.body.classList.contains("preview")) document.getElementById("root").style.zoom = Math.min(1.4, (innerWidth - 36) / 542); };
+  addEventListener("resize", fit);
+  addEventListener("message", (e) => {
+    if (e.origin !== location.origin || e.data?.type !== "scrollTo") return;
+    document.querySelector(`.page[data-slot="${CSS.escape(e.data.slot)}"]`)?.scrollIntoView({ behavior: "smooth", block: "start" });
+  });
+  addEventListener("message", async (e) => {
+    if (e.origin !== location.origin || !e.data || e.data.type !== "render") return;
+    document.body.classList.add("preview"); fit();
+    const y = scrollY; // keep the reader's place while the pages are rebuilt
+    const report = await window.__render(e.data.program, e.data.opts || {});
+    scrollTo(0, y);
+    e.source?.postMessage({ type: "rendered", id: e.data.id, report }, location.origin);
+  });
+  window.__loaded = true;
+  parent !== window && parent.postMessage({ type: "print-ready" }, location.origin);
+</script>
+</body>
+</html>
